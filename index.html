@@ -7,7 +7,7 @@
   <title>Lokuyow（ロクヨウ）</title>
   <meta name="description" content="ロクヨウ（Lokuyow）が作ったビットコイン・Nostr まわりのアプリと、SNS のリンク集です。" />
   <meta name="color-scheme" content="dark" />
-  <meta name="theme-color" content="#0a0a0b" />
+  <meta name="theme-color" content="#000000" />
 
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preload" href="images.json" as="fetch" crossorigin />
@@ -28,7 +28,7 @@
   <link rel="icon" type="image/png" sizes="16x16" href="./favicon-v2-16x16.png" />
   <link rel="manifest" href="./site.webmanifest" />
   <link rel="mask-icon" href="./safari-pinned-tab.svg" color="#f7931a" />
-  <meta name="msapplication-TileColor" content="#0a0a0b" />
+  <meta name="msapplication-TileColor" content="#000000" />
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SZ4R2YQLN8"></script>
@@ -57,92 +57,111 @@
 
   <div class="page">
     <header class="hero reveal">
-      <button id="avatarButton" class="avatar" type="button" aria-label="アイコンを切り替える">
+      <button id="avatarButton" class="avatar" type="button" aria-label="アイコンを切り替える" title="クリックかスペースキーでアイコンが変わる">
         <img id="randomImage" src="icon/s/hutu.webp" alt="ロクヨウのアイコン" width="160" height="160" fetchpriority="high" decoding="async" />
       </button>
-      <div class="hero-text">
-        <h1 class="name">
-          <span class="name-ja">ロクヨウ</span>
-          <span class="name-en">Lokuyow</span>
-        </h1>
-        <p class="tagline">ビットコインと Nostr まわりのものを、作ったり遊んだりしています。</p>
-        <p class="hint"><span class="hint-key"><kbd>Space</kbd> か</span>アイコンをタップで顔が変わる</p>
-      </div>
+      <h1 class="name">Lokuyow</h1>
+      <p class="name-ja">ロクヨウ</p>
+      <p class="tagline">ビットコインと Nostr まわりのものを作っています。</p>
     </header>
 
     <main>
       <section class="section reveal" aria-labelledby="works-title">
-        <h2 id="works-title" class="section-title"><span>作った</span><small>Works</small></h2>
-        <ul class="works" role="list">
+        <h2 id="works-title" class="label">Works</h2>
+        <ol class="works" role="list">
           <li>
             <a class="work" href="https://osats.money/" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">おいくらサッツ</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">sats・BTC・円・ドルをサッと相互換算できる計算ツール</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>osats.money</span>
+              <span class="work-no">01</span>
+              <span class="work-body">
+                <span class="work-name">おいくらサッツ</span>
+                <span class="work-desc">sats・BTC・円・ドルをサッと相互換算できる計算ツール</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://lokuyow.github.io/btc-dca-simulator/" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">今日からビットコ</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">過去の価格でビットコインの積み立て（ドルコスト平均法）をシミュレーション</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>btc-dca-simulator</span>
+              <span class="work-no">02</span>
+              <span class="work-body">
+                <span class="work-name">今日からビットコ</span>
+                <span class="work-desc">過去の価格でビットコインの積み立て（ドルコスト平均法）をシミュレーション</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://github.com/Lokuyow/nostr-zap-view" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">nostr-zap-view</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">どのサイトにも Nostr の Zap 一覧を埋め込めるウィジェット</span>
-              <span class="work-meta"><span class="tag tag-gh">GitHub</span>Lokuyow/nostr-zap-view</span>
+              <span class="work-no">03</span>
+              <span class="work-body">
+                <span class="work-name">nostr-zap-view</span>
+                <span class="work-desc">どのサイトにも Nostr の Zap 一覧を埋め込めるウィジェット</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://lokuyow.github.io/ehagaki/" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">eHagaki</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">画像や動画を端末内で圧縮して投稿できる、投稿専用の Nostr クライアント</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>ehagaki</span>
+              <span class="work-no">04</span>
+              <span class="work-body">
+                <span class="work-name">eHagaki</span>
+                <span class="work-desc">画像や動画を端末内で圧縮して投稿できる、投稿専用の Nostr クライアント</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://github.com/Lokuyow/washer-punch39" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">Washer Punch39</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">ステンレスのワッシャーに穴を打って BIP39 シードを残す DIY 金属バックアップ</span>
-              <span class="work-meta"><span class="tag tag-gh">GitHub</span>Lokuyow/washer-punch39</span>
+              <span class="work-no">05</span>
+              <span class="work-body">
+                <span class="work-name">Washer Punch39</span>
+                <span class="work-desc">ステンレスのワッシャーに穴を打って BIP39 シードを残す DIY 金属バックアップ</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://lokuyow.github.io/sawatte-wakaru-bitcoin/" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">さわってわかる<wbr />ビットコイン</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">ハッシュやマイニングのしくみを、さわって遊びながら学べる入門サイト</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>sawatte-wakaru-bitcoin</span>
+              <span class="work-no">06</span>
+              <span class="work-body">
+                <span class="work-name">さわってわかる<wbr />ビットコイン</span>
+                <span class="work-desc">ハッシュやマイニングのしくみを、さわって遊びながら学べる入門サイト</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://chobitcoin.lokuyow.workers.dev" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">ちょビットコイン</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">広告を見るだけで sats がもらえる（広告も出せる）サービス</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>chobitcoin</span>
+              <span class="work-no">07</span>
+              <span class="work-body">
+                <span class="work-name">ちょビットコイン</span>
+                <span class="work-desc">広告を見るだけで sats がもらえる（広告も出せる）サービス</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
           <li>
             <a class="work" href="https://lokuyow.github.io/nanka-kowai-bitcoin/" target="_blank" rel="noopener">
-              <span class="work-head"><span class="work-name">なんか よくわからんけど<wbr /> こわい ビットコイン</span><svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg></span>
-              <span class="work-desc">SNS で見かけるビットコインの「こわい話」が本当かどうかを図解で確かめるサイト</span>
-              <span class="work-meta"><span class="tag tag-web">Web</span>nanka-kowai-bitcoin</span>
+              <span class="work-no">08</span>
+              <span class="work-body">
+                <span class="work-name">なんか よくわからんけど<wbr /> こわい ビットコイン</span>
+                <span class="work-desc">SNS で見かけるビットコインの「こわい話」が本当かどうかを図解で確かめるサイト</span>
+              </span>
+              <svg class="work-arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
             </a>
           </li>
-        </ul>
+        </ol>
       </section>
 
       <section class="section reveal" aria-labelledby="sns-title">
-        <h2 id="sns-title" class="section-title"><span>SNS</span><small>Links</small></h2>
+        <h2 id="sns-title" class="label">Links</h2>
         <ul class="socials" role="list">
-          <li><a class="social" href="https://twitter.com/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-x" /></svg>Twitter</a></li>
-          <li><a class="social social-nostr" href="https://nostter.app/lokuyow.github.io" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-nostr" /></svg>Nostr</a></li>
-          <li><a class="social" href="https://github.com/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-github" /></svg>GitHub</a></li>
-          <li><a class="social" href="https://bsky.app/profile/lokuyow.bsky.social" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-bluesky" /></svg>Bluesky</a></li>
-          <li><a class="social" href="https://spotlight.soy/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-bulb" /></svg>Spotlight</a></li>
-          <li><a class="social" href="https://telegram.me/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-telegram" /></svg>Telegram</a></li>
-          <li><a class="social" href="https://discord.com/users/515979672706613255" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-discord" /></svg>Discord</a></li>
+          <li><a class="social" href="https://twitter.com/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-x" /></svg><span>Twitter</span></a></li>
+          <li><a class="social" href="https://nostter.app/lokuyow.github.io" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-nostr" /></svg><span>Nostr</span></a></li>
+          <li><a class="social" href="https://github.com/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-github" /></svg><span>GitHub</span></a></li>
+          <li><a class="social" href="https://bsky.app/profile/lokuyow.bsky.social" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-bluesky" /></svg><span>Bluesky</span></a></li>
+          <li><a class="social" href="https://spotlight.soy/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-bulb" /></svg><span>Spotlight</span></a></li>
+          <li><a class="social" href="https://telegram.me/Lokuyow" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-telegram" /></svg><span>Telegram</span></a></li>
+          <li><a class="social" href="https://discord.com/users/515979672706613255" target="_blank" rel="noopener me"><svg aria-hidden="true"><use href="#i-discord" /></svg><span>Discord</span></a></li>
         </ul>
       </section>
     </main>
