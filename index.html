@@ -52,7 +52,6 @@
     <symbol id="i-bluesky" viewBox="0 0 576 512"><path d="M288 227.1C261.9 176.4 190.9 81.9 124.9 35.3C61.6-9.4 37.5-1.7 21.6 5.5C3.3 13.8 0 41.9 0 58.4S9.1 194 15 213.9c19.5 65.7 89.1 87.9 153.2 80.7c3.3-.5 6.6-.9 10-1.4c-3.3 .5-6.6 1-10 1.4C74.3 308.6-9.1 342.8 100.3 464.5C220.6 589.1 265.1 437.8 288 361.1c22.9 76.7 49.2 222.5 185.6 103.4c102.4-103.4 28.1-156-65.8-169.9c-3.3-.4-6.7-.8-10-1.3c3.4 .4 6.7 .9 10 1.3c64.1 7.1 133.6-15.1 153.2-80.7C566.9 194 576 75 576 58.4s-3.3-44.7-21.6-52.9c-15.8-7.1-40-14.9-103.2 29.8C385.1 81.9 314.1 176.4 288 227.1z"/></symbol>
     <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-zap" viewBox="0 -960 960 960"><path d="m422-232 207-248H469l29-227-185 267h139l-30 208ZM320-80l40-280H160l360-520h80l-40 320h240L400-80h-80Zm151-390Z"/></symbol>
-    <symbol id="i-list" viewBox="0 -960 960 960"><path d="M320-280q17 0 28.5-11.5T360-320q0-17-11.5-28.5T320-360q-17 0-28.5 11.5T280-320q0 17 11.5 28.5T320-280Zm0-160q17 0 28.5-11.5T360-480q0-17-11.5-28.5T320-520q-17 0-28.5 11.5T280-480q0 17 11.5 28.5T320-440Zm0-160q17 0 28.5-11.5T360-640q0-17-11.5-28.5T320-680q-17 0-28.5 11.5T280-640q0 17 11.5 28.5T320-600Zm120 320h240v-80H440v80Zm0-160h240v-80H440v80Zm0-160h240v-80H440v80ZM200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm0-80h560v-560H200v560Zm0-560v560-560Z"/></symbol>
   </svg>
 
   <div class="page">
@@ -168,20 +167,11 @@
 
     <footer class="footer reveal">
       <div class="support">
-        <div class="zap-group">
-          <button class="pill" type="button"
-            data-npub="npub1a3pvwe2p3v7mnjz6hle63r628wl9w567aw7u23fzqs062v5vqcqqu3sgh3"
-            data-relays="wss://relay.nostr.band,wss://nos.lol,wss://nostr.bitcoiner.social,wss://relay.nostr.wirednet.jp,wss://yabu.me">
-            <svg aria-hidden="true"><use href="#i-zap" /></svg>Zap
-          </button>
-          <button class="pill" type="button"
-            data-title="Thanks for the Zaps!"
-            data-nzv-id="npub1a3pvwe2p3v7mnjz6hle63r628wl9w567aw7u23fzqs062v5vqcqqu3sgh3" data-max-count="8"
-            data-zap-color-mode="true"
-            data-relay-urls="wss://relay.nostr.band,wss://nos.lol,wss://nostr.bitcoiner.social,wss://relay.nostr.wirednet.jp,wss://yabu.me">
-            <svg aria-hidden="true"><use href="#i-list" /></svg>View
-          </button>
-        </div>
+        <button class="pill" type="button"
+          data-anyzap-target="npub1a3pvwe2p3v7mnjz6hle63r628wl9w567aw7u23fzqs062v5vqcqqu3sgh3"
+          data-anyzap-heading="Thanks for the Zaps!">
+          <svg aria-hidden="true"><use href="#i-zap" /></svg>Zap
+        </button>
         <span class="makibishi"></span>
       </div>
       <p class="copy">© Lokuyow</p>
@@ -190,8 +180,7 @@
 
   <script src="main.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/@nikolat/makibishi@0.2.0" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/nostr-zap@1" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/nostr-zap-view@1" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/anyzap@1" defer></script>
 </body>
 
 </html>
