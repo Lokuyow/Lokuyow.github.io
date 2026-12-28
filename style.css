@@ -288,11 +288,6 @@ svg {
   gap: 16px;
 }
 
-.zap-group {
-  display: inline-flex;
-  gap: 8px;
-}
-
 .pill {
   display: inline-flex;
   align-items: center;
@@ -318,11 +313,6 @@ svg {
 
 @media (hover: hover) {
   .pill:hover {
-    color: var(--text);
-    border-color: var(--dim);
-  }
-
-  .pill:first-child:hover {
     color: var(--accent);
     border-color: var(--accent);
   }
