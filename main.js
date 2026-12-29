@@ -62,7 +62,8 @@
   // スペースキー: 入力欄やボタン・リンクにフォーカスがあるときは本来の動作を優先
   document.addEventListener('keydown', (e) => {
     if (e.key !== ' ' || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
-    const t = e.target;
+    // anyzap の中 (shadow DOM) のボタンや入力欄は、e.target では見えない
+    const t = e.composedPath()[0];
     if (t instanceof HTMLElement && t.closest('input, textarea, select, button, a, [contenteditable]')) return;
     e.preventDefault();
     press();
